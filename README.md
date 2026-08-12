@@ -195,10 +195,3 @@ async_fifo #(
     .almost_empty(almost_empty)
 );
 ```
- 
-## 📜 License
-
-This project is released under the **MIT License**.
-You are free to use, modify, and distribute this design with attribution.
-
----
